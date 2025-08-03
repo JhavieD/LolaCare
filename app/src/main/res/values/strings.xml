@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lola\'s Reminders</string>
+    
+    <!-- Main Screen -->
+    <string name="today_tasks">Today\'s Tasks</string>
+    <string name="add_new_task">Add New Task</string>
+    <string name="view_history">View History</string>
+    <string name="no_tasks_today">No tasks for today</string>
+    <string name="mark_as_done">Done</string>
+    <string name="already_done">Completed</string>
+    
+    <!-- Add Task Screen -->
+    <string name="add_task_title">Add New Reminder</string>
+    <string name="task_name">Task Name</string>
+    <string name="task_name_hint">e.g., Metformin, Sugar Test</string>
+    <string name="task_time">Time</string>
+    <string name="task_type">Type</string>
+    <string name="medication">Medication</string>
+    <string name="sugar_test">Sugar Test</string>
+    <string name="save_task">Save</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- Task Types -->
+    <string name="medication_reminder">Medication</string>
+    <string name="sugar_test_reminder">Sugar Test</string>
+    
+    <!-- Notifications -->
+    <string name="notification_title">Time for your reminder</string>
+    <string name="notification_text">Tap to open app</string>
+    
+    <!-- History Screen -->
+    <string name="history_title">Recent Activity</string>
+    <string name="no_history">No recent activity</string>
+    
+    <!-- Time Format -->
+    <string name="time_format">HH:mm</string>
+</resources> 

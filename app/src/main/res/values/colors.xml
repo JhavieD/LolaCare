@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF5722</color>
+    <color name="accent_light">#FFAB91</color>
+    
+    <!-- High contrast colors for elderly users -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FAFAFA</color>
+    
+    <!-- Task type colors -->
+    <color name="medication_color">#4CAF50</color>
+    <color name="sugar_test_color">#FF9800</color>
+    
+    <!-- Status colors -->
+    <color name="completed_color">#4CAF50</color>
+    <color name="pending_color">#FF5722</color>
+    <color name="button_color">#2196F3</color>
+    
+    <!-- Standard colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#E0E0E0</color>
+    <color name="gray_dark">#757575</color>
+</resources> 
